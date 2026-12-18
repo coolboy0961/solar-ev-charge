@@ -74,8 +74,9 @@ views:
             state_of_charge: sensor.ep_cube_battery_energy
             state_of_charge_unit: kWh
             state_of_charge_decimals: 1
-            # Fixed icon: the card picks battery-level icons by treating the value as %
-            icon: mdi:battery
+            # No icon (" " = hidden): with 4 rows the kWh text sits near the top of the
+            # 80px circle and gets clipped on some devices (e.g. Galaxy Z Fold)
+            icon: " "
           home:
             override_state: true
           individual:

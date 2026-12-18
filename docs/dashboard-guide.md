@@ -40,7 +40,7 @@ URL: http://<NAS_IP>:8123/solar-ev-charging/overview
 | **Grid (sell)** | `sensor.smart_meter_cumulative_sell` | 累積売電量 |
 | **Battery (discharge)** | `sensor.ep_cube_ac_measured_cumulative_discharging_electric_energy` | 累積放電量 |
 | **Battery (charge)** | `sensor.ep_cube_ac_measured_cumulative_charging_electric_energy` | 累積充電量 |
-| **Battery (残量)** | `sensor.ep_cube_battery_energy` | 現在の残量 kWh (選択した日付に関係なく現在値)。アイコンは `mdi:battery` に固定 |
+| **Battery (残量)** | `sensor.ep_cube_battery_energy` | 現在の残量 kWh (選択した日付に関係なく現在値)。アイコンは非表示 (`icon: " "`) にして、円の上部で kWh 表示が切れないようにしている |
 | **Tesla** | `sensor.tesla_ev_charging_energy` | EV充電エネルギー |
 
 **前提条件:** HACS > Frontend から `energy-flow-card-plus` をインストールしておく必要がある。

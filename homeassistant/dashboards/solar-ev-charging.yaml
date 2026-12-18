@@ -70,7 +70,12 @@ views:
             entity:
               consumption: sensor.ep_cube_ac_measured_cumulative_discharging_electric_energy
               production: sensor.ep_cube_ac_measured_cumulative_charging_electric_energy
-            state_of_charge: sensor.ep_cube_remaining_stored_electricity_3
+            # Remaining kWh (like Tesla's secondary_info) instead of SOC %
+            state_of_charge: sensor.ep_cube_battery_energy
+            state_of_charge_unit: kWh
+            state_of_charge_decimals: 1
+            # Fixed icon: the card picks battery-level icons by treating the value as %
+            icon: mdi:battery
           home:
             override_state: true
           individual:

@@ -9,12 +9,8 @@ automation: !include automations.yaml
 script: !include scripts.yaml
 scene: !include scenes.yaml
 
-http:
-  use_x_forwarded_for: true
-  trusted_proxies:
-    - 127.0.0.1
-    - 172.16.0.0/12
-    - 192.168.0.0/16
+# http (reverse proxy: Trust X-Forwarded-For / Trusted proxies) is managed in
+# the UI since HA 2026.8: Settings > System > Network. Do not re-add it here.
 
 # =============================================================
 # Solar Surplus EV Charging - Template Sensors
@@ -341,7 +337,6 @@ mqtt:
       device_class: connectivity
 
 lovelace:
-  mode: storage
   dashboards:
     solar-ev-charging:
       mode: yaml

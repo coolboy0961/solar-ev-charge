@@ -241,7 +241,7 @@ views:
                   toolbar:
                     show: true
                 legend:
-                  show: true
+                  show: false
                 stroke:
                   width: 1
                 fill:
@@ -329,7 +329,7 @@ views:
                   toolbar:
                     show: true
                 legend:
-                  show: true
+                  show: false
                 stroke:
                   curve: smooth
                   width: 1
